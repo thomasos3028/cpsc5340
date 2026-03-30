@@ -3,15 +3,14 @@
 //
 // Copyright © 2025 Auburn University.
 // All Rights Reserved.
-
+//
 
 import SwiftUI
 
-enum ContentCategory : String, CaseIterable {
+enum ContentCategory: String, CaseIterable {
     case cities = "Cities"
     case hobbies = "Hobbies"
     case books = "Books"
-    
 }
 
 struct HomeView: View {
@@ -45,9 +44,10 @@ struct HomeView: View {
             CitiesView(searchText: $searchText)
         } else if selectedCategory == .hobbies {
             HobbiesView(searchText: $searchText)
+        } else {
+            BooksView(searchText: $searchText)
         }
     }
-    
 }
 
 #Preview {
